@@ -1,0 +1,18 @@
+BEGIN
+    PRINT "Start"
+    
+    GATHER ingredients
+    
+    IF ingredients are complete THEN
+        ROLL dough
+        SHAPE into circle
+        BAKE for 10 to 15 minutes UNTIL crust is golden
+        SLICE
+        PRINT "Enjoy!"
+    ELSE
+        BUY missing ingredients
+        GOTO step 2
+    ENDIF
+    
+    PRINT "End"
+END
